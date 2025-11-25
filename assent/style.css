@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fdf4f4;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background: #fff;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #c49a6c;
+}
+
+.logo {
+    height: 60px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #6b4226;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c49a6c;
+}
+
+main {
+    margin-left: 2%;
+    margin-right: 2%;
+    padding: 20px;
+    text-align: center;
+}
+.primerafila{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.segundafila{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+.t1{
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 220px;
+  margin-left: 50px;
+}
+
+.t2{
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 220px;
+  margin-left: 50px;
+}
+
+.t1-1{
+  text-align: center;
+}
+#lista-carrito {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+#lista-carrito li {
+  background: white;
+  padding: 15px;
+  margin: 10px auto;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+
+form input, form textarea {
+    margin: 10px 0;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background: #6b4226;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #c49a6c;
+}
+.pack1{
+    border: solid 3p;
+
+}
+.Tarjetas{
+    display: flex;
+}
+.card{
+    margin-left: 10px ;
+    background-color: white;
+    border-radius: 5%   ;
+}
+.imagen{
+    height: 500px;
+    width: 500px;
+}
+.primerafila{
+    display: flex;
+}
